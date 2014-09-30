@@ -46,7 +46,7 @@ class Options
   public CommitSubOptions CommitVerb { get; set; }
 
   [VerbOption("push", HelpText = "Update remote refs along with associated objects.")]
-  public PushOptions AddVerb { get; set; }
+  public PushSubOptions AddVerb { get; set; }
  
   [VerbOption("tag", HelpText = "Update remote refs along with associated objects.")]
   public TagSubOptions TagVerb { get; set; }
