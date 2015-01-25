@@ -10,6 +10,10 @@ The [clipr](https://github.com/nemec/clipr) project is an alternative command li
 
 [ManyConsole](https://github.com/fschwiet/ManyConsole) is an extension to NDesk.Options for writing console applications with multiple commands.
 
+Are there others? Add them here.
+
+***
+
 # Home
 
 
