@@ -1,3 +1,18 @@
+# Warning
+
+2015-01-25: The original developer (who has sole commit access) has put this project on hold indefinitely to focus on other things.
+
+## Alternative Projects
+
+[@cosmo0](https://github.com/cosmo0) is [maintaining a fork](https://github.com/cosmo0/commandline) of this project so that any bugs that are found may be fixed. Although he does not actively develop the project, he will accept pull requests.
+
+The [clipr](https://github.com/nemec/clipr) project is an alternative command line parser in the style of Python's ArgParse library.
+
+[ManyConsole](https://github.com/fschwiet/ManyConsole) is an extension to NDesk.Options for writing console applications with multiple commands.
+
+# Home
+
+
 The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command line arguments and related tasks.
 
 **A lot is supplied out of the box, but almost everything is customizable when necessary.**
