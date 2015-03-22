@@ -1,4 +1,4 @@
-Mapping a method with **HelpOptionAttribute** will allow the parser to display a help screen when parsing rule are violated.
+Mapping a method with **HelpOptionAttribute** will allow the parser to display a help screen when parsing rules are violated.
 
 ```csharp
 class Options
@@ -14,12 +14,12 @@ class Options
 }
 ```
 
-In this sample the ``-p|--person-to-great`` option is mandatory. Omitting it will cause the parser to display the string returned by ``Options::GetUsage()``.
+In this sample, the ``-p|--person-to-great`` option is mandatory. Omitting it will cause the parser to display the string returned by ``Options::GetUsage()``.
 
-When mapping a method with ``HelpOption`` the are only few constraints to respect. The method must be an instance method, it has to return a string and accept no parameters. The name of the method is your choice.
+When mapping a method with ``HelpOption`` there are only a few constraints to respect. The method must be an instance method, it has to return a string and accept no parameters. The name of the method is your choice.
 
 ## Using HelpText Class
-The ``CommandLine.Text`` namespace contains helper types to make easy the render of the help screen.
+The ``CommandLine.Text`` namespace contains helper types to make it easy to render the help screen.
 
 ```csharp
 class Options
@@ -44,12 +44,12 @@ class Options
 }
 ```
 
-In this example the method creates an HelpText instance, it uses secondary helper types to specify heading and copyright informations and sets some preferences.
+In this example the method creates a HelpText instance, it uses secondary helper types to specify heading and copyright information and sets some preferences.
 
-Then it simply add text as a ``StringBuilder`` and with a single call (``AddOptions``) renders the options block. Every option attribute (except ``ValueList``) inherits from ``BaseOptionAttribute`` and this type has a property named ``BaseOptionAttribute::HelpText`` and precisely the value of this property is used by ``AddOptions`` method.
+Then it simply adds text as a ``StringBuilder`` and with a single call (``AddOptions``) renders the options block. Every option attribute (except ``ValueList``) inherits from ``BaseOptionAttribute`` and this type has a property named ``BaseOptionAttribute::HelpText`` and precisely the value of this property is used by ``AddOptions`` method.
 
 ## Handling Parsing Errors
-Parsing errors like badly formatted values or missing required options can be captured as generic list of ``ParsingError`` type. Access this data requires that your target class contains a property of type ``IParserState`` decored with ``ParserStateAttribute``.
+Parsing errors like badly formatted values or missing required options can be captured as generic list of ``ParsingError`` type. Access this data requires that your target class contains a property of type ``IParserState`` decorated with ``ParserStateAttribute``.
 
 ```csharp
 class Options
@@ -88,7 +88,7 @@ public sealed class BadOptionInfo
 
 **Remarks:** you're not entitled to provide your own implementation of ``IParserState``. The library comes with a default implementation named ``ParserState`` with an internal constructor.
 
-The following snippet of code demonstrates how to report errors using ``HelpText::RenderParsingErrorsText`` for render the text block automatically:
+The following snippet of code demonstrates how to report errors using ``HelpText::RenderParsingErrorsText`` for rendering the text block automatically:
 
 ```csharp
 class Options
@@ -117,7 +117,7 @@ class Options
 ```
 
 ## Automatic Building 
-By taking advantage of assembly attributes you can build ``HelpText`` instance with one line of code.
+By taking advantage of assembly attributes, you can build ``HelpText`` instance with one line of code.
 
 Define the following attributes (usually in Properties/AssemblyInfo.cs):
 
@@ -138,21 +138,21 @@ Define the following attributes (usually in Properties/AssemblyInfo.cs):
 
 **Remarks**: if you don't define these attributes the library will provide reasonable defaults for you.
 
-Now inside **Options::GetUsage** method just make call ``AutoBuild`` with a delegate, intended to format errors:
+Now inside **Options::GetUsage** method just make a call to ``AutoBuild`` with a delegate, intended to format errors:
 
 ```csharp
 return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErrorsHandler(this, current));
 ```
 
-As previously stated the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
+As previously state,d the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
 
-If you want write a custom delegate the signature is ``Action<HelpText>``. Please refer to the [built-in](https://github.com/gsscoder/commandline/blob/master/src/libcmdline/Text/HelpText.cs#L339) one for reference.
+If you want write a custom delegate the signature is ``Action<HelpText>``. Please refer to the [built-in](https://github.com/gsscoder/commandline/blob/master/src/libcmdline/Text/HelpText.cs#L339) for reference.
 
 ## Localize Help Strings
 
-There's a quite (still now) undocumented feature that let you display words like _Required_ in your national language.
+There's quite a few (still) undocumented features that let you display words like _Required_ in your national language.
 
-There's an ``HelpText`` constructor overload that accept a:
+There's a ``HelpText`` constructor overload that accepts a:
 
 ```csharp
 public abstract class BaseSentenceBuilder
