@@ -49,7 +49,7 @@ In this example the method creates a HelpText instance, it uses secondary helper
 Then it simply adds text as a ``StringBuilder`` and with a single call (``AddOptions``) renders the options block. Every option attribute (except ``ValueList``) inherits from ``BaseOptionAttribute`` and this type has a property named ``BaseOptionAttribute::HelpText`` and precisely the value of this property is used by ``AddOptions`` method.
 
 ## Handling Parsing Errors
-Parsing errors like badly formatted values or missing required options can be captured as generic list of ``ParsingError`` type. Access this data requires that your target class contains a property of type ``IParserState`` decorated with ``ParserStateAttribute``.
+Parsing errors like badly formatted values or missing required options can be captured as generic list of ``ParsingError`` type. Access to this data requires that your target class contains a property of type ``IParserState`` decorated with ``ParserStateAttribute``.
 
 ```csharp
 class Options
