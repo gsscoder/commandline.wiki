@@ -144,7 +144,7 @@ Now inside **Options::GetUsage** method just make a call to ``AutoBuild`` with a
 return HelpText.AutoBuild(this, (HelpText current) => HelpText.DefaultParsingErrorsHandler(this, current));
 ```
 
-As previously state,d the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
+As previously stated, the parser knows when to call **GetUsage** and **AutoBuild** knows how to format the help screen for you.
 
 If you want write a custom delegate the signature is ``Action<HelpText>``. Please refer to the [built-in](https://github.com/gsscoder/commandline/blob/master/src/libcmdline/Text/HelpText.cs#L339) for reference.
 
