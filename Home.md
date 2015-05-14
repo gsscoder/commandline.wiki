@@ -4,7 +4,7 @@
 
 ## Alternative Projects
 
-[@cosmo0](https://github.com/cosmo0) is [maintaining a fork](https://github.com/cosmo0/commandline) of this project so that any bugs that are found may be fixed. Although he does not actively develop the project, he will accept pull requests.
+[@cosmo0](https://github.com/cosmo0) is [maintaining a fork](https://github.com/cosmo0/commandline) of this project so that any bugs that are found may be fixed. Although he does not actively develop the project, he will accept pull requests. He's published the fork on nuget at https://www.nuget.org/packages/CommandLineParser20/
 
 The [clipr](https://github.com/nemec/clipr) project is an alternative command line parser in the style of Python's ArgParse library.
 
