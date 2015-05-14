@@ -12,7 +12,8 @@ The [clipr](https://github.com/nemec/clipr) project is an alternative command li
 
 Are there others? Add them here.
 
-A quick nuget search shows rather a lot https://www.nuget.org/packages?q=command+line+argument+parser
+A quick nuget search shows rather a lot https://www.nuget.org/packages?q=command+line+argument+parser not to mention the getopt clones https://www.nuget.org/packages?q=getopt
+
 
 ***
 
