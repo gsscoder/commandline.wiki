@@ -1,4 +1,4 @@
-2015-01-25: The original developer (who has sole commit access) has put this project on hold indefinitely to focus on other things.
+2015-01-25: The original developer (who has sole commit access) has put this project on hold indefinitely to focus on other things. See the [[wiki homepage|https://github.com/gsscoder/commandline/wiki]] for more info.
 
 ## History
 - I'm currently devoting most of my time left over from my ordinary job to ``new kernel`` development.
