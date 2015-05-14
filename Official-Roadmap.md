@@ -1,3 +1,5 @@
+2015-01-25: The original developer (who has sole commit access) has put this project on hold indefinitely to focus on other things.
+
 ## History
 - I'm currently devoting most of my time left over from my ordinary job to ``new kernel`` development.
 - As some of you know this project was born _closed source_ as a `mini-framework` for writing satellite command line tools as part of a greater suite; (most of these were executable and used in scripts, dedicated host of specialized of `HttpListener`-based tiny server and small *nix daemons runned using `Mono`).
