@@ -30,7 +30,7 @@ As long as you supply values they will be set to corresponding properties:
 $ app 10 str1 str2 str3 1.1
 ```
 
-If you omit ``Min`` and ``Max`` constraint, all available values will be captured by the sequence. So there's no sense to define ``Value`` attribute with higher index after a sequence value without range constraint:
+If you omit ``Min`` and ``Max`` constraint, all available values will be captured by the sequence. So there's no sense to define ``Value`` attribute with higher index after a sequence value that lack a range constraint:
 ```csharp
 class Options {
   [Value(0)]
