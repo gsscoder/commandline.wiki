@@ -1,6 +1,6 @@
 # Warning
 
-2015-06-03: @gsscoder is back to work on the project. He will now follow up to everything: **issues**, **pull requests**, **emails** and **twitter messages**. He apologizes for being away so long in this [announcement](https://github.com/gsscoder/commandline/issues/152). If you can't wait to see some PR merged to previous stable or pre-release, maintained [alternatives](#alternative projects) do exist.
+2015-06-03: @gsscoder is back to work on the project. He will now follow up to everything: **issues**, **pull requests**, **emails** and **twitter messages**. He apologizes for being away so long in this [announcement](https://github.com/gsscoder/commandline/issues/152). If you can't wait to see some PR merged to previous stable or pre-release, maintained [alternatives](#alternative-projects) do exist.
 
 2015-01-25: The original developer (who has sole commit access) <del>has put this project on hold indefinitely to focus on other things</del>.
 
