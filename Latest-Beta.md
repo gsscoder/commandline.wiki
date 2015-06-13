@@ -1,4 +1,5 @@
-As you can see Version 2.0 is now released as __pre-release__.
+As you can see Version 2.0 is publicly available as __pre-release__. This is not only a matter of _stability_ but it means that **API** could be subject to change until it quits pre-release status.
+From a git repository perspective 2.0 pre-release lives in `master` branch (opposites to latest stable that is stored in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2) branch; others previous versions are tagged). Depending on development state, public branches may exist, but are normally of author and main contributors interest only.
 
 As first I suggest you to refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class.
 
