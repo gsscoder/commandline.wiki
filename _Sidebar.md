@@ -17,5 +17,5 @@
 * [[Advanced Topics]]
 
 ## Project
-* [[Latest-Version-(2.0-pre-release)]]
+* [[Latest-Version]]
 * [[Official Roadmap]]
