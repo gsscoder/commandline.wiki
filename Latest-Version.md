@@ -63,6 +63,17 @@ This allows:
 ```bash
 $ app -t int:long:string
 ```
+Omitting option name is perfectly legal. In this case the long name will be inferred from identifier name.
+```csharp
+class Options {
+  [Option]
+  public bool Version { get; set; }
+}
+```
+This allows:
+```bash
+$ app --version
+```
 
 ## Parsing
 Parsing is easy as writing one line of code:
