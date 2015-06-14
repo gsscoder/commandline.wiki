@@ -4,7 +4,7 @@
 
 2015-01-25: <del>The original developer (who has sole commit access) has put this project on hold indefinitely to focus on other things</del>.
 ***
-**IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Beta]].
+**IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
 ***
 # Home
 
