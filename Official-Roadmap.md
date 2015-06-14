@@ -11,7 +11,7 @@
 - If something changes, expect me to update this document too.
 
 ## Optional Reading
-- [[Latest Beta]] notes.
+- [[Latest Version]] notes.
 - [Issue #62](https://github.com/gsscoder/commandline/issues/67) if you wish to contribute in these times.
 - [Issue #59](https://github.com/gsscoder/commandline/issues/59) about Public API _side effects_ and future directions.
 
