@@ -3,6 +3,11 @@ From a git repository perspective 2.0 pre-release lives in `master` branch (oppo
 
 As first I suggest you to refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class.
 
+## Get it
+I suggest you to clone the repository, since I'll not push the pre-release on NuGet so ofter. Anyway each time it happens, I'll warn Twitter followers.
+
+![Install-Package CommandLineParser -Pre](https://raw.githubusercontent.com/gsscoder/commandline/master/art/CommandLinePreRelNuGet.png)
+
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
 
