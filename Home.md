@@ -20,7 +20,7 @@ The Command Line Parser Library offers to CLR applications a clean and concise A
 ## At glance
 * Library available via NuGet:
  - Latest Stable: ``Install-Package CommandLineParser``.
- - Latest Beta (not currently avaible): ``Install-Package CommandLineParser -Pre``.
+ - Latest Version: ``Install-Package CommandLineParser -Pre`` (owns its [documentation](https://github.com/gsscoder/commandline/wiki/Latest-Version)).
 * One line parsing using default singleton: ``CommandLine.Parser.Default.ParseArguments(...)``.
 
 ## Overview
