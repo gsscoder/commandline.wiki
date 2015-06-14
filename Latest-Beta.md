@@ -27,7 +27,7 @@ class Options {
 ```
 
 As long as you supply values they will be set to corresponding properties:
-```
+```bash
 $ app 10 str1 str2 str3 1.1
 ```
 
@@ -45,6 +45,18 @@ class Options {
   [Value(2)]
   public DoubleValue { get; set; }
 }
+```
+
+`Option` attribute supports also a Separator property to mimic previous `OptionList` behavior when applied to sequences.
+```csharp
+class Options {
+  [Option('t', Separator=':')]
+  public IEnumerable<string> Types { get; set; }
+}
+```
+This allows:
+```bash
+$ app -t int:long:string
 ```
 
 ## Parsing
