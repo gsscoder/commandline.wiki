@@ -47,7 +47,7 @@ class Options {
 }
 ```
 
-`Option` attribute supports also a Separator property to mimic previous `OptionList` behavior when applied to sequences.
+``Option`` attribute supports also a ``Separator`` property to mimic previous ``OptionList`` behavior when applied to sequences.
 ```csharp
 class Options {
   [Option('t', Separator=':')]
