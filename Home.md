@@ -38,7 +38,7 @@ The command line input, read from the standard entry point as string array, is t
 5. It has been used for years in closed and open source projects.
 6. This project has also grown through the interaction of enthusiastic users and from constructive criticism.
 7. Comments and various types of communication are taken seriously by the author.
-8. Warp speed start with [templates](https://github.com/gsscoder/commandline/tree/master/src/templates).
+8. Warp speed start with [templates](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2/src/templates).
 
 ***
 
