@@ -12,7 +12,7 @@
 
 ## Optional Reading
 - [[Latest Version]] notes.
-- [Issue #62](https://github.com/gsscoder/commandline/issues/67) if you wish to contribute in these times.
+- <del>[Issue #62](https://github.com/gsscoder/commandline/issues/67) if you wish to contribute in these times.</del>
 - [Issue #59](https://github.com/gsscoder/commandline/issues/59) about Public API _side effects_ and future directions.
 
 ## Roadmap
