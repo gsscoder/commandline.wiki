@@ -1,7 +1,5 @@
 **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
 ***
-# Home
-
 The Command Line Parser Library offers to CLR applications a clean and concise API for manipulating command line arguments and related tasks.
 
 **A lot is supplied out of the box, but almost everything is customizable when necessary.**
