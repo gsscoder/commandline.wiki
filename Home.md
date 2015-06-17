@@ -7,7 +7,7 @@ The Command Line Parser Library offers to CLR applications a clean and concise A
 * It allows you to display an help screen with an high degree of customization and a simple way to report syntax errors to the user.
 * Everything that is boring and repetitive to be programmed stands up on library shoulders, letting you concentrate yourself on core logic.
 
-**This library provides _hassle free_ command line parsing with a constantly updated API since 2005.**
+**This library provides _hassle free_ command line parsing with a constantly updated API since 2005.** You can read these comments about latest stable on [CodePlex](https://commandline.codeplex.com/releases/view/102590#ReviewsAnchor) to know what people say about the project.
 
 ## At glance
 * Library available via NuGet:
