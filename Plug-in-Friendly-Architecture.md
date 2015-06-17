@@ -80,3 +80,6 @@ if (parser.ParseArguments(args, appOptions)) {
   }
 }
 ```
+
+# Note
+This useful feature from one of ours main contributor is still not implemented in pre-release 2.0 (that's a deep refactoring inside/out), but it will.
