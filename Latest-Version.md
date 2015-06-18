@@ -8,6 +8,11 @@ I suggest you to clone the repository, since I'll not push the pre-release on Nu
 
 ![Install-Package CommandLineParser -Pre](https://raw.githubusercontent.com/gsscoder/commandline/master/art/CommandLinePreRelNuGet.png)
 
+If want to try immediately after my Twitter post and you use Visual Studio, maybe that the last package is still not listed. So take note of the version and install it via the Package Manager Console (in this case you can safely omit `-Pre` switch, not version suffix). For example for 2.0.4-pre:
+```
+PM> Install-Package CommandLineParser -Version 2.0.4-pre
+```
+
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
 
