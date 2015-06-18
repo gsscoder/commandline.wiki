@@ -92,7 +92,7 @@ Also `Min=1, Max=1` should be avoided (even if perfectly legal) in favor of `Req
 ## Parsing
 Parsing is easy as writing one line of code:
 ```csharp
-var result = Parser.Default.ParseArguments<Options>(args)
+var result = Parser.Default.ParseArguments<Options>(args);
 ```
 
 This is a basic scenario (without verbs); here we're using the default pre-built instance to parse input arguments using rules engraved in ``Options`` type (as described above).
@@ -102,5 +102,24 @@ The ``result`` variable (here defined used implicit typing) is of type ``ParserR
 ``ParserResult<T>`` is a monadic type that exposes an instance of ``T`` through its ``Value`` property. When its ``Errors`` sequence (``IEnumerable<Error>``) is empty, than ``Value`` is properly loaded with parsed values.
 
 Even if it's possible examine the errors sequence, it's recommended quit with appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to ``Console.Error``.
+
+## Verbs
+
+To take advantage of verb commands simply an option class for each verb decorated with `[Verb]` attribute:
+```csharp
+Verb("add", HelpText = "Add file contents to the index.")]
+class AddOptions { //normal options here
+}
+[Verb("commit", HelpText = "Record changes to the repository.")]
+class CommitOptions { //normal options here
+}
+[Verb("clone", HelpText = "Clone a repository into a new directory.")]
+class CloneOptions { //normal options here
+}
+```
+A this point you have to use a proper `ParserArguments` overload that accepts more than one type (without using the overload with variadic arguments, the library define versions with up to 16 type parameters):
+```csharp
+var result = Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args);
+```
 
 __TODO: to complete__
