@@ -17,6 +17,10 @@ When applied to sequences you can define also ``Min`` and ``Max`` properties to 
 
 ``Value`` resembles previous ``ValueOption`` and ``ValueList``. Like new ``Option`` attribute can be applied to sequences and now supports ``Required`` property.
 
+Both attributes support also a `Required` constraint that force the user to supply a value.
+
+## [Value] attribute
+
 Values are partitioned using index. Let's see an example:
 ```csharp
 class Options {
@@ -51,6 +55,8 @@ class Options {
   public DoubleValue { get; set; }
 }
 ```
+
+## [Option] attribute
 
 ``Option`` attribute supports also a ``Separator`` property to mimic previous ``OptionList`` behavior when applied to sequences.
 ```csharp
