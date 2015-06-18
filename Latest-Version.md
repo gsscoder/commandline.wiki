@@ -56,17 +56,6 @@ class Options {
 
 ## [Option] attribute
 
-``Option`` attribute supports also a ``Separator`` property to mimic previous ``OptionList`` behavior when applied to sequences.
-```csharp
-class Options {
-  [Option('t', Separator=':')]
-  public IEnumerable<string> Types { get; set; }
-}
-```
-This allows:
-```bash
-$ app -t int:long:string
-```
 Omitting option name is perfectly legal. In this case the long name will be inferred from identifier name.
 ```csharp
 class Options {
@@ -77,6 +66,18 @@ class Options {
 This allows:
 ```bash
 $ app --version
+```
+
+``Option`` attribute supports also a ``Separator`` property to mimic previous ``OptionList`` behavior when applied to sequences.
+```csharp
+class Options {
+  [Option('t', Separator=':')]
+  public IEnumerable<string> Types { get; set; }
+}
+```
+This allows:
+```bash
+$ app -t int:long:string
 ```
 
 ## Capturing sequences
