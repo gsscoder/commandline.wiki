@@ -118,12 +118,12 @@ class CloneOptions { //normal options here
 }
 ```
 
-A this point you have to use a proper `ParserArguments` overload that accepts more than one type (without using the overload with variadic arguments, the library define versions with up to 16 type parameters):
+A this point you have to use a proper `ParserArguments<T1, T2...>` overload that accepts more than one type (without using the overload with variadic arguments, the library define versions with up to 16 type parameters):
 ```csharp
 var result = Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args);
 ```
 
-In this case the `T Value` property of `ParserResult<T>` will be `object` but will contain the proper instance if parsing succeeds.
+In this case the `T Value` property of `ParserResult<T>` will be `object` but will contain the proper instance if parsing succeeds or `NullInstance` if fails.
 
 In this scenario the parser supplies you an additional `help` verb that allows:
 ```bash
