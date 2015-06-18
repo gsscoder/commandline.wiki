@@ -15,9 +15,7 @@ Version 2.0 uses only two attributes to describe option syntax, ``Option`` and `
 
 When applied to sequences you can define also ``Min`` and ``Max`` properties to define a range of values.
 
-``Value`` resembles previous ``ValueOption`` and ``ValueList``. Like new ``Option`` attribute can be applied to sequences and now supports ``Required`` property.
-
-Both attributes support also a `Required` constraint that force the user to supply a value.
+``Value`` resembles previous ``ValueOption`` and ``ValueList``. Like new ``Option`` attribute can be applied to sequences and now supports ``Required`` property too.
 
 ## [Value] attribute
 
