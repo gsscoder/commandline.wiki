@@ -130,6 +130,8 @@ var result = Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptio
 
 In this case the `T Value` property of `ParserResult<T>` will be `object` but will contain the proper instance if parsing succeeds or `NullInstance` if fails.
 
+The only change with normal parsing is the requirement to query the `ParserResult<object>.Value` property and invoke the application logic written to handle a specific verb.
+
 In this scenario the parser supplies you an additional `help` verb that allows:
 ```bash
 $ app help clone
