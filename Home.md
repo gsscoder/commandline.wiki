@@ -33,4 +33,5 @@ The command line input, read from the standard entry point as string array, is t
 8. Warp speed start with [templates](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2/src/templates).
 
 ## Maintained Fork(s)
-During a temporary period the project has been halted and @cosmo0, maintained its [fork](https://github.com/cosmo0/commandline). I've to thank him for keeping the project alive.
+- During a temporary period the project has been halted and @cosmo0 maintained its [fork](https://github.com/cosmo0/commandline). I've to thank him for keeping the project alive.
+- If someone else is maintaining another fork, please get in touch if interested in adding the link here.
