@@ -112,7 +112,7 @@ Even if it's possible examine the errors sequence, it's recommended quit with ap
 
 To take advantage of verb commands simply an option class for each verb decorated with `[Verb]` attribute:
 ```csharp
-Verb("add", HelpText = "Add file contents to the index.")]
+[Verb("add", HelpText = "Add file contents to the index.")]
 class AddOptions { //normal options here
 }
 [Verb("commit", HelpText = "Record changes to the repository.")]
