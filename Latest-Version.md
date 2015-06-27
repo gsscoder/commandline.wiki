@@ -1,16 +1,16 @@
-As you can see Version 2.0 is publicly available as __pre-release__. This is not only a matter of _stability_ but it means that **API** could be subject to change until it quits pre-release status.
-From a git repository perspective 2.0 pre-release lives in `master` branch (opposites to latest stable that is stored in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2) branch; others previous versions are tagged). Depending on development state, public branches may exist, but are normally of author and main contributors interest only.
+As you can see Version 2.0 is publicly available as __alpha__. This is not only a matter of _stability_ but it means that **API** could be subject to change until it quits pre-release status.
+From a git repository perspective 2.0 alpha lives in `master` branch (opposites to latest stable that is stored in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2) branch; others previous versions are tagged). Depending on development state, public branches may exist, but are normally of author and main contributors interest only.
 
 As first I suggest you to refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class.
 
 ## Get it
-I suggest you to clone the repository, since I'll not push the pre-release on NuGet so often. Anyway each time it happens, I'll warn Twitter followers.
+I suggest you to clone the repository, since I'll not push the alpha on NuGet so often. Anyway each time it happens, I'll warn Twitter followers.
 
 ![Install-Package CommandLineParser -Pre](https://raw.githubusercontent.com/gsscoder/commandline/master/art/CommandLinePreRelNuGet.png)
 
-If want to try immediately after my Twitter post and you use Visual Studio, maybe that the last package is still not listed. So take note of the version and install it via the Package Manager Console (in this case you can safely omit `-Pre` switch, not version suffix). For example for 2.0.4-pre:
+If want to try immediately after my Twitter post and you use Visual Studio, maybe that the last package is still not listed. So take note of the version and install it via the Package Manager Console. For example for 2.0.9-alpha:
 ```
-PM> Install-Package CommandLineParser -Version 2.0.4-pre
+PM> Install-Package CommandLineParser -Version 2.0.4-alpha
 ```
 
 ## Options
