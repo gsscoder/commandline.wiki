@@ -184,7 +184,7 @@ type options = {
 }
 ```
 
-As you can see the `options.offset` record member was defined as `option<int64>` since the library as full support of `option<'a>` (full CLR name type name `Microsoft.FSharp.Core.FSharpOption<T>`).
+As you can see the `options.offset` record member was defined as `option<int64>` since the library has full support of `option<'a>` (full CLR name type name `Microsoft.FSharp.Core.FSharpOption<T>`).
 
 ## Need help?
 
