@@ -145,4 +145,29 @@ $ app help
 ```
 Or will display an help screen for available verbs.
 
-__TODO: to complete__
+## Immutable Target
+
+If you develop according to functional programming, you probably won't define mutable like the ones presented in samples.
+
+You're free to define an immutable type:
+```csharp
+class Options {
+  private readonly IEnumerable<string> Files;
+  private readonly bool Verbose;
+  private readonly long Offset;
+
+  public Options(IEnumerable<string> files, bool verbose, long offset) {
+    this.Files = files;
+    this.Verbose = verbose;
+    this.Offset = offset;
+  }
+
+  public IEnumerable<string> Files { get { return files; } }
+
+  public bool Verbose { get { return verbose; } }
+
+  public long Offset { get { return offset; } ]
+}
+```
+
+The parser will rank this class as immutable by the absence of public property setters and fields.
