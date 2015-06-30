@@ -162,12 +162,26 @@ class Options {
     this.Offset = offset;
   }
 
+  [Option]
   public IEnumerable<string> Files { get { return files; } }
 
+  [Option]
   public bool Verbose { get { return verbose; } }
 
+  [Option]
   public long Offset { get { return offset; } ]
 }
 ```
 
 The parser will rank this class as immutable by the absence of public property setters and fields.
+
+This is the same feature that allow you to parse against an **F#** record:
+```fsharp
+type options = {
+  [<Option>] files : seq<string>;
+  [<Option>] verbose : bool;
+  [<Option>] offset : option int64;
+}
+```
+
+As you can see the `options.offset` record member was defined as `option<int64>` since the library as full support of `option<'a>` (full CLR name type name `Microsoft.FSharp.Core.FSharpOption<T>`).
