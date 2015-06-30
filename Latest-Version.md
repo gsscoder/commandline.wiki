@@ -147,7 +147,7 @@ Or will display an help screen for available verbs.
 
 ## Immutable Target
 
-If you develop according to functional programming, you probably won't define mutable like the ones presented in samples.
+If you develop according to functional programming, you probably won't define a mutable type like the ones presented in samples.
 
 You're free to define an immutable type:
 ```csharp
