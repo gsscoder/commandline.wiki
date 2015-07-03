@@ -17,7 +17,7 @@ PM> Install-Package CommandLineParser -Version 2.0.4-alpha
 ```
 
 ## Overview
-The library doesn't depend on any other assembly. The reference to `FSharp.Core.dll` is needed only at _compile time_ and required runtime only from **F#** projects (that contain such dependency by default).
+The library doesn't depend on any other assembly. The reference to `FSharp.Core.dll` is needed only at _compile time_ and required _runtime_ only from **F#** projects (that contain such dependency by default).
 
 Parser is activated from `Parser` class defined in `CommandLine` namespace. I suggest you to use the pre-configured default singleton and build the instance on your own only when really required.
 ```csharp
