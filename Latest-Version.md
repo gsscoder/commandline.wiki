@@ -31,6 +31,10 @@ var parser = new Parser(with => with.EnableDashDash = true);
 var result = parser.ParseArguments<Options(args)
 ```
 
+In the latter case the `Parser(Action<ParserSettings>)` constructor was called to configure the parser via the `ParserSettings` instance.
+
+The `CommandLine.Text` namespace contains everything you need to create an user friendly help screen.
+ 
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
 
