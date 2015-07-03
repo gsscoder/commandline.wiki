@@ -16,6 +16,21 @@ If want to try immediately after my Twitter post and you use Visual Studio, mayb
 PM> Install-Package CommandLineParser -Version 2.0.4-alpha
 ```
 
+## Overview
+The library doesn't depend on any other assembly. The reference to `FSharp.Core.dll` is needed only at _compile time_ and required runtime only from **F#** projects (that contain such dependency by default).
+
+Parser is activated from `Parser` class defined in `CommandLine` namespace. I suggest you to use the pre-configured default singleton and build the instance on your own only when really required.
+```csharp
+using CommandLine;
+
+// (1) default singleton
+var result = Parser.Default.ParseArguments<Options>(args);
+
+// (2) build and configure instance
+var parser = new Parser(with => with.EnableDashDash = true);
+var result = parser.ParseArguments<Options(args)
+```
+
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
 
