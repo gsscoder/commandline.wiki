@@ -33,9 +33,11 @@ var result = parser.ParseArguments<Options(args)
 
 In the latter case the `Parser(Action<ParserSettings>)` constructor was called to configure the parser via the `ParserSettings` instance.
 
-The `CommandLine.Text` namespace contains everything you need to create an user friendly help screen. This is done in a completely automatic manner, if `ParserSettings.HelpWriter` is set. The default instance `Parser.Default` is initialized with `ParserSettings.HelpWriter = Console.Error`.
+The `CommandLine.Text` namespace contains everything you need to create an user friendly help screen. This is done in a completely automatic manner, if `ParserSettings.HelpWriter` is set.
 
-Anyway you're not forced to use these features and you can take advantage an customize these behaviours to the degree you like.
+For example, the default instance `Parser.Default` initializes with `ParserSettings.HelpWriter` to `Console.Error`.
+
+Anyway you're not forced to use these features and you can take advantage and customize these behaviours to the degree you like.
  
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
