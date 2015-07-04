@@ -138,7 +138,7 @@ Even if it's possible examine the errors sequence, it's recommended quit with ap
 
 This small hierarchy is modeled like an **F#** discriminated union. You don't need a type cast to discover which derived you got, but you can simply examine the `Tag` property.
 
-Two convenience extension method will help you access values:
+Two convenience extension methods will help you access values:
 ```csharp
 var result = Parser.Default.ParseArguments<Options>(args)
   .WithParsed(options => ...) // options is an instance of Options type
