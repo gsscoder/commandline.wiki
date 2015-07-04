@@ -130,9 +130,20 @@ This is a basic scenario (without verbs); here we're using the default pre-built
 
 The ``result`` variable (here defined used implicit typing) is of type ``ParserResult<T>`` or better ``ParserResult<Options>`` in this specific case.
 
-``ParserResult<T>`` is a type that exposes an instance of ``T`` through its ``Value`` property. When its ``Errors`` sequence (``IEnumerable<Error>``) is empty, than ``Value`` is properly loaded with parsed values.
+If **parsing succeed**, you'll get a the derived ``Parsed<T>`` type that exposes an instance of ``T`` through its ``Value`` property.
+
+If **parsing fails**, you'll get a derived ``NotParsed<T>`` type with errors present in ``Errors`` sequence.
 
 Even if it's possible examine the errors sequence, it's recommended quit with appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to ``Console.Error``.
+
+This small hierarchy is modeled like an **F#** discriminated union. You don't need a type cast to discover which derived you got, but you can simply examine the `Tag` property.
+
+Two convenience extension method will help you access values:
+```csharp
+var result = Parser.Default.ParseArguments<Options>(args)
+  .WithParsed(options => ...) // options is an instance of Options type
+  .WithNotParsed(errors => ...) // errors is an sequence of type IEnumerable<Error>
+```
 
 ## Verbs
 
@@ -156,7 +167,7 @@ var result = Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptio
 
 In this case the `T Value` property of `ParserResult<T>` will be `object` but will contain the proper instance if parsing succeeds or `NullInstance` if fails.
 
-The only change with normal parsing is the requirement to query the `ParserResult<object>.Value` property and invoke the application logic written to handle a specific verb.
+The only change with normal parsing is the requirement to query the `Parsed<object>.Value` property and invoke the application logic written to handle a specific verb.
 
 In this scenario the parser supplies you an additional `help` verb that allows:
 ```bash
