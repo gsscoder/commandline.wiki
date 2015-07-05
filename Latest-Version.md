@@ -145,6 +145,17 @@ var result = Parser.Default.ParseArguments<Options>(args)
   .WithNotParsed(errors => ...) // errors is an sequence of type IEnumerable<Error>
 ```
 
+These methods accept a `System.Action` lambda, but if you prefer a more correct functional approach, you can transform the parser result into any other value using `Return(...)`:
+```csharp
+// you can directly turn the result into an exit code for example
+int Main(string[] args) {
+  return Parser.Default.ParseArguments<Options>(args)
+    .Return(
+      options => RunAndReturnExitCode(options),
+      _ => 1);
+}
+```
+
 ## Verbs
 
 To take advantage of verb commands simply an option class for each verb decorated with `[Verb]` attribute:
