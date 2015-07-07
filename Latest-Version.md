@@ -89,9 +89,9 @@ class Options {
 }
 ```
 
-## [Option] attribute
+### [Option] attribute
 
-Omitting option name is perfectly legal. In this case the long name will be inferred from identifier name.
+Omitting an option name is perfectly acceptable. In such a case, the long name will be inferred from the member's name.
 ```csharp
 class Options {
   [Option]
@@ -103,7 +103,7 @@ This allows:
 $ app --version
 ```
 
-``Option`` attribute supports also a ``Separator`` property to mimic previous ``OptionList`` behavior when applied to sequences.
+`Option` attribute also supports a `Separator` property to mimic the deprecated `OptionList` behavior when applied to sequences.
 ```csharp
 class Options {
   [Option('t', Separator=':')]
