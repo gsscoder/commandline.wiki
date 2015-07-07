@@ -130,7 +130,7 @@ Parsing is as easy as writing one line of code:
 var result = Parser.Default.ParseArguments<Options>(args);
 ```
 
-The following is a basic usage scenario (without verbs) utilizing the default pre-built instance to parse input arguments and using the rules specified in `Options` (as described above).
+The above is a basic usage scenario (without verbs) utilizing the default pre-built instance to parse input arguments and using the rules specified in `Options` (as described above).
 
 The `result` variable (defined here using implicit typing) is of type `ParserResult<T>`, or more specifically `ParserResult<Options>`.
 
