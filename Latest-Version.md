@@ -1,10 +1,10 @@
-As you can see Version 2.0 is publicly available as __alpha__. This is not only a matter of _stability_ but it means that **API** could be subject to change until it quits pre-release status.
+As you can see, Version 2.0 is publicly available as an __alpha__. This is not only a matter of _stability_, but it means that the **API** is subject to change until it is promoted beyond pre-release status.
 
-From a git repository perspective 2.0 alpha lives in `master` branch (opposites to latest stable that is stored in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2) branch; others previous versions are tagged).
+From a git repository perspective, 2.0 alpha lives in the `master` branch, while the latest stable branch can be found in the [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2) branch; previous versions are tagged).
 
-Depending on development state, public branches may exist, but are normally of author and main contributors interest only.
+Public branches may exist as part of development, but are normally of collaborator's interest only.
 
-As first I suggest you to refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of ``Parser`` class.
+I recommend you refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of the ``Parser`` class to get started.
 
 ## Get it
 I suggest you to clone the repository, since I'll not push the alpha on NuGet so often. Anyway each time it happens, I'll warn Twitter followers.
