@@ -1,6 +1,6 @@
 As you can see, Version 2.0 is publicly available as an __alpha__. This is not only a matter of _stability_, but it means that the **API** is subject to change until it is promoted beyond pre-release status.
 
-From a git repository perspective, 2.0 alpha lives in the `master` branch, while the latest stable branch can be found in the [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2) branch; previous versions are tagged).
+From a git repository perspective, 2.0 alpha lives in the `master` branch, while the latest stable branch can be found in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2); previous versions are tagged.
 
 Public branches may exist as part of development, but are normally of collaborator's interest only.
 
