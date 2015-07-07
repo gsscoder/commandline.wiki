@@ -9,11 +9,13 @@ I recommend you refer to [unit tests](https://github.com/gsscoder/commandline/bl
 ## Get it
 I recommend cloning the repository since I will not push the alpha branch to NuGet very often. Each time I publish the alpha, I'll warn [Twitter followers](https://twitter.com/gsscoder).
 
-![Install-Package CommandLineParser -Pre](https://raw.githubusercontent.com/gsscoder/commandline/master/art/CommandLinePreRelNuGet.png)
+```PowerShell
+PM> Install-Package CommandLineParser -Pre
+```
 
 I will sometimes hold off on listing the latest alpha versions on NuGet that I mention in tweets, so take note of the version and install it via the Package Manager Console. For example, to install 2.0.9-alpha:
 
-```
+```PowerShell
 PM> Install-Package CommandLineParser -Version 2.0.9-alpha
 ```
 
