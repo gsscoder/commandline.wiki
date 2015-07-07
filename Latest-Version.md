@@ -206,9 +206,9 @@ If you develop according to functional programming, you probably won't define a 
 You're free to define an immutable type:
 ```csharp
 class Options {
-  private readonly IEnumerable<string> Files;
-  private readonly bool Verbose;
-  private readonly long Offset;
+  private readonly IEnumerable<string> files;
+  private readonly bool verbose;
+  private readonly long offset;
 
   public Options(IEnumerable<string> files, bool verbose, long offset) {
     this.Files = files;
