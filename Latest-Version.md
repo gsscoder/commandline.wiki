@@ -180,6 +180,15 @@ In this case the `T Value` property of `ParserResult<T>` will be `object` but wi
 
 The only change with normal parsing is the requirement to query the `Parsed<object>.Value` property and invoke the application logic written to handle a specific verb.
 
+An helper extension method is provided to simplify this task:
+```csharp
+Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args)
+  .WithParsed<AddOptions>(opts => ...)
+  .WithParsed<CommitOptions>(opts => ...)
+  .WithParsed<CloneOptions>(opts => ...)
+  .WithNotParsed(errs => ...)
+```
+
 In this scenario the parser supplies you an additional `help` verb that allows:
 ```bash
 $ app help clone
