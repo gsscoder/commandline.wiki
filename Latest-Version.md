@@ -44,13 +44,13 @@ The default instance `Parser.Default` initializes with `ParserSettings.HelpWrite
 These features are completely optional, so you can take advantage of and customize features to any degree you like.
  
 ## Options
-Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
+Version 2.0 uses only two attributes to describe option syntax: `Option` and `Value`·
 
-``Option`` works much like in previous version but it can be applied to scalar or sequence value (``IEnumerable<T>``).
+`Option` works much like in previous versions, but it can be applied to scalar or sequence values (`IEnumerable<T>`).
 
-When applied to sequences you can define also ``Min`` and ``Max`` properties to define a range of values.
+When applied to sequences you can also define `Min` and `Max` properties to specify a range of values.
 
-``Value`` resembles previous ``ValueOption`` and ``ValueList``. Like new ``Option`` attribute can be applied to sequences and now supports ``Required`` property too.
+`Value` resembles `ValueOption` and `ValueList` from previous versions. Akin the new `Option` attribute, they can be applied to sequences, and now support the `Required` property too.
 
 ## [Value] attribute
 
