@@ -32,7 +32,7 @@ var result = Parser.Default.ParseArguments<Options>(args);
 
 // (2) build and configure instance
 var parser = new Parser(with => with.EnableDashDash = true);
-var result = parser.ParseArguments<Options(args)
+var result = parser.ParseArguments<Options>(args)
 ```
 
 In the latter case the `Parser(Action<ParserSettings>)` constructor was called to configure the parser via the `ParserSettings` instance.
