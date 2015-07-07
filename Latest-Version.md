@@ -20,9 +20,10 @@ PM> Install-Package CommandLineParser -Version 2.0.9-alpha
 ```
 
 ## Overview
-The library doesn't depend on any other assembly. The reference to `FSharp.Core.dll` is needed only at _compile time_ and required _runtime_ only from **F#** projects (that contain such dependency by default).
+The package doesn't have any dependencies. The reference to `FSharp.Core.dll` is needed only at _compile time_ or at _runtime_ for **F#** projects (which contain this reference by default).
 
-Parser is activated from `Parser` class defined in `CommandLine` namespace. I suggest you to use the pre-configured default singleton and build the instance on your own only when really required.
+The Parser is activated from the `Parser` class, defined in the `CommandLine` namespace. I suggest that you use the pre-configured `Default` singleton, constructing an your own instance only when really required.
+
 ```csharp
 using CommandLine;
 
@@ -36,11 +37,11 @@ var result = parser.ParseArguments<Options(args)
 
 In the latter case the `Parser(Action<ParserSettings>)` constructor was called to configure the parser via the `ParserSettings` instance.
 
-The `CommandLine.Text` namespace contains everything you need to create an user friendly help screen. This is done in a completely automatic manner, if `ParserSettings.HelpWriter` is set.
+The `CommandLine.Text` namespace contains everything you need to create a user friendly help screen. This is done in a completely automated manner if `ParserSettings.HelpWriter` is set.
 
-For example, the default instance `Parser.Default` initializes with `ParserSettings.HelpWriter` to `Console.Error`.
+The default instance `Parser.Default` initializes with `ParserSettings.HelpWriter` set to `Console.Error`.
 
-Anyway you're not forced to use these features and you can take advantage and customize these behaviours to the degree you like.
+These features are completely optional, so you can take advantage of and customize features to any degree you like.
  
 ## Options
 Version 2.0 uses only two attributes to describe option syntax, ``Option`` and ``Value``·
