@@ -211,9 +211,9 @@ class Options {
   private readonly long offset;
 
   public Options(IEnumerable<string> files, bool verbose, long offset) {
-    this.Files = files;
-    this.Verbose = verbose;
-    this.Offset = offset;
+    this.files = files;
+    this.verbose = verbose;
+    this.offset = offset;
   }
 
   [Option]
