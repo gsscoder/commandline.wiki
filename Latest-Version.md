@@ -7,13 +7,14 @@ Public branches may exist as part of development, but are normally of collaborat
 I recommend you refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of the ``Parser`` class to get started.
 
 ## Get it
-I suggest you to clone the repository, since I'll not push the alpha on NuGet so often. Anyway each time it happens, I'll warn Twitter followers.
+I recommend cloning the repository since I will not push the alpha branch to NuGet very often. Each time I publish the alpha, I'll warn [Twitter followers](https://twitter.com/gsscoder).
 
 ![Install-Package CommandLineParser -Pre](https://raw.githubusercontent.com/gsscoder/commandline/master/art/CommandLinePreRelNuGet.png)
 
-If want to try immediately after my Twitter post and you use Visual Studio, maybe that the last package is still not listed. So take note of the version and install it via the Package Manager Console. For example for 2.0.9-alpha:
+I will sometimes hold off on listing the latest alpha versions on NuGet that I mention in tweets, so take note of the version and install it via the Package Manager Console. For example, to install 2.0.9-alpha:
+
 ```
-PM> Install-Package CommandLineParser -Version 2.0.4-alpha
+PM> Install-Package CommandLineParser -Version 2.0.9-alpha
 ```
 
 ## Overview
