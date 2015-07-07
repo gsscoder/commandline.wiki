@@ -115,14 +115,13 @@ This allows:
 $ app -t int:long:string
 ```
 
-## Capturing sequences
+## Capturing Sequences
 
-As said you can apply both attributes to `IEnumerable<T>` (where `T` is a CLR built-in datatype, like `string`, `int`, etc).
+As mentioned above, you can apply both new attributes to `IEnumerable<T>` (where `T` is a CLR built-in data type such as `string`, `int`, etc).
 
-You can also specify also a `Min` constraint or a `Max` constraint alone: this means you only want check for minimum or maximum number of elements. Breaking a constraint will cause parsing to fail.
+You can also specify a `Min` constraint or a `Max` constraint alone: this means you only want check for minimum or maximum number of elements. Breaking a constraint will cause parsing to fail.
 
-Also if you can overlay `Min=1` with `Required=true`, there's no sense in doing so, since the parser will check `Required` before the `Min` constraint. In this case you should favor `Min=1`.
-Also `Min=1, Max=1` should be avoided (even if perfectly legal) in favor of `Required=true`. 
+You could overlay `Min=1` with `Required=true` but there's no point in doing so because the parser will check `Required` before the `Min` constraint. In this case you should favor `Min=1` whilst `Min=1, Max=1` should be avoided (even though they will behave as expected) in favor of `Required=true`. 
 
 ## Parsing
 Parsing is easy as writing one line of code:
