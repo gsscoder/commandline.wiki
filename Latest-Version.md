@@ -124,31 +124,32 @@ You can also specify a `Min` constraint or a `Max` constraint alone: this means 
 You could overlay `Min=1` with `Required=true` but there's no point in doing so because the parser will check `Required` before the `Min` constraint. In this case you should favor `Min=1` whilst `Min=1, Max=1` should be avoided (even though they will behave as expected) in favor of `Required=true`. 
 
 ## Parsing
-Parsing is easy as writing one line of code:
+
+Parsing is as easy as writing one line of code:
 ```csharp
 var result = Parser.Default.ParseArguments<Options>(args);
 ```
 
-This is a basic scenario (without verbs); here we're using the default pre-built instance to parse input arguments using rules engraved in ``Options`` type (as described above).
+The following is a basic usage scenario (without verbs) utilizing the default pre-built instance to parse input arguments and using the rules specified in `Options` (as described above).
 
-The ``result`` variable (here defined used implicit typing) is of type ``ParserResult<T>`` or better ``ParserResult<Options>`` in this specific case.
+The `result` variable (defined here using implicit typing) is of type `ParserResult<T>`, or more specifically `ParserResult<Options>`.
 
-If **parsing succeed**, you'll get a the derived ``Parsed<T>`` type that exposes an instance of ``T`` through its ``Value`` property.
+If **parsing succeeds**, you'll get a the derived `Parsed<T>` type that exposes an instance of `T` through its `Value` property.
 
-If **parsing fails**, you'll get a derived ``NotParsed<T>`` type with errors present in ``Errors`` sequence.
+If **parsing fails**, you'll get a derived `NotParsed<T>` type with errors present in `Errors` sequence.
 
-Even if it's possible examine the errors sequence, it's recommended quit with appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to ``Console.Error``.
+Even though it's possible to examine the `Errors` sequence, it's recommended to quit with an appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to `Console.Error`.
 
-This small hierarchy is modeled like an **F#** discriminated union. You don't need a type cast to discover which derived you got, but you can simply examine the `Tag` property.
+This small hierarchy is modeled like an **F#** discriminated union. You don't need a type cast to discover which derived type you received, you can simply examine the `Tag` property.
 
-Two convenience extension methods will help you access values:
+Two convenient extension methods are provided to help you access values:
 ```csharp
 var result = Parser.Default.ParseArguments<Options>(args)
   .WithParsed(options => ...) // options is an instance of Options type
   .WithNotParsed(errors => ...) // errors is an sequence of type IEnumerable<Error>
 ```
 
-These methods accept a `System.Action` lambda, but if you prefer a more correct functional approach, you can transform the parser result into any other value using `Return(...)`:
+These methods accept a `System.Action` lambda, but if you prefer another approach, you can transform the parser result into any other value using `Return(...)`:
 ```csharp
 // you can directly turn the result into an exit code for example
 int Main(string[] args) {
