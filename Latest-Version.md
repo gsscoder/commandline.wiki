@@ -52,9 +52,9 @@ When applied to sequences you can also define `Min` and `Max` properties to spec
 
 `Value` resembles `ValueOption` and `ValueList` from previous versions. Akin the new `Option` attribute, they can be applied to sequences, and now support the `Required` property too.
 
-## [Value] attribute
+### [Value] Attribute
 
-Values are partitioned using index. Let's see an example:
+Values are partitioned by index. For example:
 ```csharp
 class Options {
   [Value(0)]
@@ -68,12 +68,12 @@ class Options {
 }
 ```
 
-As long as you supply values they will be set to corresponding properties:
+So long as you supply values, they will be set to corresponding properties:
 ```bash
 $ app 10 str1 str2 str3 1.1
 ```
 
-If you omit ``Min`` and ``Max`` constraint, all available values will be captured by the sequence. So there's no sense to define ``Value`` attribute with higher index after a sequence value that lack a range constraint:
+If you omit `Min` and `Max` constraints, all available values will be captured by the sequence. There's no point defining a `Value` attribute with a higher index than that of a sequence `Value` which lacks a range constraint:
 ```csharp
 class Options {
   [Value(0)]
