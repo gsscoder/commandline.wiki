@@ -89,7 +89,7 @@ class Options {
 }
 ```
 
-### [Option] attribute
+### [Option] Attribute
 
 Omitting an option name is perfectly acceptable. In such a case, the long name will be inferred from the member's name.
 ```csharp
