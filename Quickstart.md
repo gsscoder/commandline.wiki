@@ -91,4 +91,9 @@ if (CommandLine.Parser.Default.ParseArguments(args, options))
     else
         Console.WriteLine("working ...");
 }
+else
+{
+    // Display the default usage information
+    Console.WriteLine(options.GetUsage());
+}
 ```
