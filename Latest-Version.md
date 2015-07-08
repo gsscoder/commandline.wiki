@@ -95,12 +95,12 @@ Omitting an option name is perfectly acceptable. In such a case, the long name w
 ```csharp
 class Options {
   [Option]
-  public bool Version { get; set; }
+  public string UserId { get; set; }
 }
 ```
 This allows:
 ```bash
-$ app --version
+$ app --userid=root
 ```
 
 `Option` attribute also supports a `Separator` property to mimic the deprecated `OptionList` behavior when applied to sequences.
