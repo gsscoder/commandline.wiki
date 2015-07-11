@@ -267,7 +267,13 @@ In a verbs scenario you got also the `help` built-in verb: it's able to display 
 The parser can print for you also version information (taken from assembly level attributes) using `--version` switch or `version` verb (both built-in).
 
 If you use prebuilt singleton, it's configured to print the help screen to `Console.Error`. You can change this default setting, creating and configuring a `Parser` instance by your own:
+```csharp
+var parser = new Parser(config => config.HelpWriter = Console.Out);
+```
 
+There's a great difference between **2.0** and previous stable(s), since only the new version can generate help for `Value` positional options. To avoid the standard naming of `value pos. N` (where `N` is `ValueAttribute.Index`), you can use the new `MetaName` property.
+
+If you want manage the help screen by our own, leave `ParserSettings.HelpWriter` not set and when parsing fail build and print your custom help screen. Also in such case, you're not forced to do everything from scratch: you can use the same types used by the library to create the help screen in `CommandLine.Text` namespace.
 
 ## Further Notes
 
