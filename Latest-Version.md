@@ -256,6 +256,19 @@ type options = {
 
 As you can see the `options.offset` record member was defined as `option<int64>` since the library has full support for `option<'a>` (full CLR name type name `Microsoft.FSharp.Core.FSharpOption<T>`).
 
-## Need help?
+## Help Screen
+
+One of strength points of this library resides in its ability to automatically generate for you an help screen. This is formatted using common conventions of command line applications using metadata you define in `Option`, `Value` and `Verb` attribute.
+
+You always got an extra `--help` switch that stop processing and display this help screen to the user. The help screen is also displayed when parsing fail, along clear and explicit description of every parsing error generated.
+
+In a verbs scenario you got also the `help` built-in verb: it's able to display the verbs index (a list of all verbs) or, when invoked with another verb as attribute, it will display the specific help screen of such verb.
+
+The parser can print for you also version information (taken from assembly level attributes) using `--version` switch or `version` verb (both built-in).
+
+If you use prebuilt singleton, it's configured to print the help screen to `Console.Error`. You can change this default setting, creating and configuring a `Parser` instance by your own:
+
+
+## Further Notes
 
 This section is the a reduced version of full wiki, still dedicated to latest stable. Sometimes old informations can be adapted to **2.0.x**, but if not feel free to ask opening an issue. 
