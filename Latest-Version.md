@@ -260,20 +260,21 @@ As you can see the `options.offset` record member was defined as `option<int64>`
 
 One of strengths of this library lies in the ability to automatically generate an help screen for the end user. This is formatted using common conventions of command line applications through the use of metadata defined in `Option`, `Value` and `Verb` attributes.
 
-You always got an extra `--help` switch that stop processing and display this help screen to the user. The help screen is also displayed when parsing fail, along clear and explicit description of every parsing error generated.
+You always got an extra `--help` switch that halts processing and displays such help screen. The latter is also displayed when parsing process fails, along with clear and explicit description of every error encountered.
 
-In a verbs scenario you got also the `help` built-in verb: it's able to display the verbs index (a list of all verbs) or, when invoked with another verb as attribute, it will display the specific help screen of such verb.
+In verbs scenario you got also an `help` built-in verb: it's able to display the verbs index (with the list of all verbs) or, when invoked with another verb as argument, it will display the specific help screen of requested verb.
 
-The parser can print for you also version information (taken from assembly level attributes) using `--version` switch or `version` verb (both built-in).
+The parser can print for you also version information (taken from assembly level attributes) using the built-in `--version` switch or the built-in `version` verb.
 
-If you use prebuilt singleton, it's configured to print the help screen to `Console.Error`. You can change this default setting, creating and configuring a `Parser` instance by your own:
+If you use the prebuilt singleton, this is configured to print the help screen to `Console.Error`. You can change this setting, creating and configuring a `Parser` instance by your own:
 ```csharp
+// As you can see, it's a really simple:
 var parser = new Parser(config => config.HelpWriter = Console.Out);
 ```
 
-There's a great difference between **2.0** and previous stable(s), since only the new version can generate help for `Value` positional options. To avoid the standard naming of `value pos. N` (where `N` is `ValueAttribute.Index`), you can use the new `MetaName` property.
+There's a great difference between **2.0** and previous stable(s), since the new version is the only that can handle and generate help for `Value` positional options. To avoid the standard naming of `value pos. N` (where `N` is `ValueAttribute.Index`), you can use the new `MetaName` property.
 
-If you want manage the help screen by our own, leave `ParserSettings.HelpWriter` not set and when parsing fail build and print your custom help screen. Also in such case, you're not forced to do everything from scratch: you can use the same types used by the library to create the help screen in `CommandLine.Text` namespace.
+If you want to manage the help screen by our own, just leave `ParserSettings.HelpWriter` not set and, when parsing fails, build and print your custom help screen. Also in such case, you're not forced to do everything from scratch: you can use the same types employed by the library that live in `CommandLine.Text` namespace.
 
 ## Further Notes
 
