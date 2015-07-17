@@ -1,10 +1,10 @@
-As you can see, Version 2.0 is publicly available as an __alpha__. This is not only a matter of _stability_, but it means that the **API** is subject to change until it is promoted beyond pre-release status.
+As you can see, Version 2.0 is publicly available as an __alpha__. This is not just a matter of _stability_, it also means that the **API** is subject to change until it is promoted beyond pre-release status.
 
 From a git repository perspective, 2.0 alpha lives in the `master` branch, while the latest stable branch can be found in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2); previous versions are tagged.
 
 Public branches may exist as part of development, but are normally of collaborator's interest only.
 
-I recommend you refer to [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of the ``Parser`` class to get started.
+I recommend that you refer to the [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of the ``Parser`` class to get started.
 
 ## Get it
 I recommend cloning the repository since I will not push the alpha branch to NuGet very often. Each time I publish the alpha, I'll warn [Twitter followers](https://twitter.com/gsscoder).
@@ -20,9 +20,9 @@ PM> Install-Package CommandLineParser -Version 2.0.9-alpha
 ```
 
 ## Overview
-The package doesn't have any dependencies. The reference to `FSharp.Core.dll` is needed only at _compile time_ or at _runtime_ for **F#** projects (which contain this reference by default).
+The package doesn't have any dependencies. The reference to `FSharp.Core.dll` is only required at _compile time_ or at _runtime_ for **F#** projects (which contain this reference by default).
 
-The Parser is activated from the `Parser` class, defined in the `CommandLine` namespace. I suggest that you use the pre-configured `Default` singleton, constructing an your own instance only when really required.
+The Parser is activated from the `Parser` class, defined in the `CommandLine` namespace. I suggest that you use the pre-configured `Default` singleton, and only construct your own instance when really required.
 
 ```csharp
 using CommandLine;
@@ -121,7 +121,7 @@ As mentioned above, you can apply both new attributes to `IEnumerable<T>` (where
 
 You can also specify a `Min` constraint or a `Max` constraint alone: this means you only want check for minimum or maximum number of elements. Breaking a constraint will cause parsing to fail.
 
-You could overlay `Min=1` with `Required=true` but there's no point in doing so because the parser will check `Required` before the `Min` constraint. In this case you should favor `Min=1` whilst `Min=1, Max=1` should be avoided (even though they will behave as expected) in favor of `Required=true`. 
+You could overlay `Min=1` with `Required=true` but there's no point in doing so because the parser will check `Required` before the `Min` constraint. In this case you should favour `Min=1` whilst `Min=1, Max=1` should be avoided (even though they will behave as expected) in favour of `Required=true`. 
 
 ## Parsing
 
@@ -140,7 +140,7 @@ If **parsing fails**, you'll get a derived `NotParsed<T>` type with errors prese
 
 Even though it's possible to examine the `Errors` sequence, it's recommended to quit with an appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to `Console.Error`.
 
-This small hierarchy is modeled like an **F#** discriminated union. You don't need a type cast to discover which derived type you received, you can simply examine the `Tag` property.
+This small hierarchy is modelled like an **F#** discriminated union. You don't need a type cast to discover which derived type you received, you can simply examine the `Tag` property.
 
 Two convenient extension methods are provided to help you access values:
 ```csharp
@@ -260,13 +260,13 @@ As you can see the `options.offset` record member was defined as `option<int64>`
 
 One of strengths of this library lies in the ability to automatically generate an help screen for the end user. This is formatted using common conventions of command line applications through the use of metadata defined in `Option`, `Value` and `Verb` attributes.
 
-You always got an extra `--help` switch that halts processing and displays such help screen. The latter is also displayed when parsing process fails, along with clear and explicit description of every error encountered.
+The library supplies a built-in `--help` switch that halts processing and displays the help screen. The help screen is also displayed when parsing process fails, along with clear and explicit description of every error encountered.
 
-In verbs scenario you got also an `help` built-in verb: it's able to display the verbs index (with the list of all verbs) or, when invoked with another verb as argument, it will display the specific help screen of requested verb.
+When using verbs, the library supplies a built-in `help` verb. It displays the verbs index (with the list of all verbs) or, when invoked with another verb as argument, it will display the specific help screen of the requested verb.
 
-The parser can print for you also version information (taken from assembly level attributes) using the built-in `--version` switch or the built-in `version` verb.
+The parser can also print version information (taken from assembly level attributes) using the built-in `--version` switch or the built-in `version` verb.
 
-If you use the prebuilt singleton, this is configured to print the help screen to `Console.Error`. You can change this setting, creating and configuring a `Parser` instance by your own:
+If you use the pre-built singleton, this is configured to print the help screen to `Console.Error`. You can change this setting, creating and configuring a `Parser` instance by your own:
 ```csharp
 // As you can see, it's a really simple:
 var parser = new Parser(config => config.HelpWriter = Console.Out);
@@ -278,4 +278,4 @@ If you want to manage the help screen by our own, just leave `ParserSettings.Hel
 
 ## Further Notes
 
-This section is the a reduced version of full wiki, still dedicated to latest stable. Sometimes old informations can be adapted to **2.0.x**, but if not feel free to ask opening an issue. 
+This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue. 
