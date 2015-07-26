@@ -278,7 +278,7 @@ If you want to manage the help screen by our own, just leave `ParserSettings.Hel
 
 ## Unparsing
 
-You can transform back a parsed instance or a freshly created one to a string with command line arguments.
+You can transform back a parsed instance or a freshly created one into a string with command line arguments.
 Assuming this options class:
 ```csharp
 class Options {
@@ -286,7 +286,7 @@ class Options {
   [Option('w')] public IEnumerable<string> Words { get; set; }
 }
 ```
-And defining this instance:
+And building up this instance:
 ```csharp
 var options = new Options { InputFile = "infile.csv", Words = new[] { "these", "are", "words" } };
 ```
@@ -294,18 +294,18 @@ You can format a command line string invoking:
 ```csharp
 var arguments = CommandLine.Parser.Default.FormatCommandLine(options); 
 ```
-Output will be:
+Output will be as above:
 ```
 --input infile.csv -w these are words
 ```
-In this first version of this feature the output is not customizable, but follows the following algorithm:
+In this first version of such feature the output is not customizable, but follows the above algorithm:
 - options before values and sorted by name
 - values sorted by index
 - long name preferred over short name
 - basic syntax: `name[space]value`
 - strings with spaces and double quotes are correctly formatted and escaped
 
-The feature will work with immutable instances and already supports F# `'T option` type.
+The feature will work with immutable instances and already supports **F#** `'T option` type.
 
 ## Further Notes
 
