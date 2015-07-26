@@ -305,7 +305,7 @@ In this first version of such feature the output is not customizable, but follow
 - basic syntax: `name[space]value`
 - strings with spaces and double quotes are correctly formatted and escaped
 
-The feature will work with immutable instances and already supports **F#** `'T option` type.
+The feature will work with immutable instances and already supports **F#** `'T option` type. If the instance contains the `Verb` attribute, its name will be prepended before options.
 
 ## Further Notes
 
