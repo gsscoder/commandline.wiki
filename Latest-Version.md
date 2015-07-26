@@ -276,6 +276,37 @@ There's a great difference between **2.0** and previous stable(s), since the new
 
 If you want to manage the help screen by our own, just leave `ParserSettings.HelpWriter` not set and, when parsing fails, build and print your custom help screen. Also in such case, you're not forced to do everything from scratch: you can use the same types employed by the library that live in `CommandLine.Text` namespace.
 
+## Unparsing
+
+You can transform back a parsed instance or a freshly created one to a string with command line arguments.
+Assuming this options class:
+```csharp
+class Options {
+  [Option('i','input')] public string InputFile { get; set; }
+  [Option('w')] public IEnumerable<string> Words { get; set; }
+}
+```
+And defining this instance:
+```csharp
+var options = new Options { InputFile = "infile.csv", Words = new[] { "these", "are", "words" } };
+```
+You can format a command line string invoking:
+```csharp
+var arguments = CommandLine.Parser.Default.FormatCommandLine(options); 
+```
+Output will be:
+```
+--input infile.csv -w these are words
+```
+In this first version of this feature the output is not customizable, but follows the following algorithm:
+- options before values and sorted by name
+- values sorted by index
+- long name preferred over short name
+- basic syntax: `name[space]value`
+- strings with spaces and double quotes are correctly formatted and escaped
+
+The feature will work with immutable instances and already supports F# `'T option` type.
+
 ## Further Notes
 
 This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue. 
