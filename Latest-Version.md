@@ -292,7 +292,7 @@ var options = new Options { InputFile = "infile.csv", Words = new[] { "these",
 ```
 You can format a command line string invoking:
 ```csharp
-var arguments = CommandLine.Parser.Default.FormatCommandLine(options); 
+var arguments = CommandLine.Parser.Default.FormatCommandLine(options);
 ```
 Output will be as above:
 ```
@@ -315,11 +315,15 @@ class UnParserSettings {
   NameStyleFormat NameStyleFormat { get; set; }
   // Group defined bool switches?
   bool GroupSwitches { get; set; }
-  // Use equal toke with long name when possible?
-  bool UseEqualToken { get; set;
+  // Use equal sign with long name when possible?
+  bool UseEqualToken { get; set; }
 }
 
 string FormatCommandLine<T>(T options, Action<UnParserSettings> configuration)
+```
+Example:
+```csharp
+var arguments = CommandLine.Parser.Default.FormatCommandLine(options, config => config.GroupSwitches = true);
 ```
 
 ## Further Notes
