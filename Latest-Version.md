@@ -307,6 +307,21 @@ In this first version of such feature the output is not customizable, but follow
 
 The feature will work with immutable instances and already supports **F#** `'T option` type. If the instance contains the `Verb` attribute, its name will be prepended before options.
 
+If you need more control over output, you can use the following overload:
+```csharp
+enum NameStyleFormat { PreferLongName, PerferShortName }
+class UnParserSettings {
+  // Short or long name?
+  NameStyleFormat NameStyleFormat { get; set; }
+  // Group defined bool switches?
+  bool GroupSwitches { get; set; }
+  // Use equal toke with long name when possible?
+  bool UseEqualToken { get; set;
+}
+
+string FormatCommandLine<T>(T options, Action<UnParserSettings> configuration)
+```
+
 ## Further Notes
 
 This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue. 
