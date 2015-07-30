@@ -325,6 +325,27 @@ Example:
 var arguments = CommandLine.Parser.Default.FormatCommandLine(options, config => config.GroupSwitches = true);
 ```
 
+## [Usage] Attribute
+
+The `Usage` attribute is a new **2.0.x** feature that allow you format application usage examples with easy. You've to mark a static property of your instance or verb instance class and supply metadata as in the snippet above.
+```csharp
+class Options {
+  // Normal options here.
+
+[Usage(ApplicationAlias = "yourapp")]
+public static IEnumerable<Example> Examples {
+  get {
+    yield return new Example("Normal scenario", new Options { InputFile = "file.bin", OutputFile = "out.bin" });
+    yield return new Example("Logging warnings", UnParserSettings.WithGroupSwitchesOnly() , new Options { InputFile = "file.bin", LogWarning = true });
+    yield return new Example("Logging errors", new[] { UnParserSettings.WithGroupSwitchesOnly(), UnParserSettings.WithUseEqualTokenOnly() }, new Options { InputFile = "file.bin", LogError = true });
+  }
+}
+```
+
+The real constraints are visibility, data type and the need to define the property static; anyway I'll suggest you to name the property `Examples` in all your applications.
+
+The `Example` class is used to supply metadata to `HelpText.AutoBuild()` that will add a properly formatted `USAGE:` section to your help screen.
+
 ## Further Notes
 
-This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue. 
+This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue.
