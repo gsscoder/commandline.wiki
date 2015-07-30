@@ -312,7 +312,7 @@ If you need more control over output, you can use the following overload:
 enum NameStyleFormat { PreferLongName, PerferShortName }
 class UnParserSettings {
   // Short or long name?
-  NameStyleFormat NameStyleFormat { get; set; }
+  bool PreferShortName { get; set; }
   // Group defined bool switches?
   bool GroupSwitches { get; set; }
   // Use equal sign with long name when possible?
