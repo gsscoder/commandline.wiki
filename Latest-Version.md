@@ -327,10 +327,10 @@ var arguments = CommandLine.Parser.Default.FormatCommandLine(options, config => 
 
 ## [Usage] Attribute
 
-The `Usage` attribute is a new **2.0.x** feature that allow you format application usage examples with easy. You've to mark a static property of your instance or verb instance class and supply metadata as in the snippet above.
+The `Usage` attribute is a new **2.0.x** feature that allows you to format application usage examples with easy. You've to mark a static property of your _instance_ or _verb instance_ class and supply metadata as in the snippet above.
 ```csharp
 class Options {
-  // Normal options here.
+// Normal options here.
 
 [Usage(ApplicationAlias = "yourapp")]
 public static IEnumerable<Example> Examples {
@@ -342,7 +342,7 @@ public static IEnumerable<Example> Examples {
 }
 ```
 
-The real constraints are visibility, data type and the need to define the property static; anyway I'll suggest you to name the property `Examples` in all your applications.
+The real constraints are visibility, data type and the need to define the property as static; anyway I'll suggest you to name such property `Examples` as standard.
 
 The `Example` class is used to supply metadata to `HelpText.AutoBuild()` that will add a properly formatted `USAGE:` section to your help screen.
 ```csharp
@@ -356,9 +356,9 @@ class Example {
 }
 ```
 
-The important thing to know is that `UnParserSettings` is exactly the same type accepted by `Parser.FormatCommandLine<T>(T options, Action<UnParserSettings>)`; since this API is the same used internally to generate part of example command line arguments.
+The important thing to know is that `UnParserSettings` is exactly the same type accepted by `Parser.FormatCommandLine<T>(T options, Action<UnParserSettings>)`; since this API is the same used internally to generate part of the example command line.
 
-`UnParserSettings.WithGroupSwitchesOnly()` and `UnParserSettings.WithUseEqualTokenOnly()` are just factory methods to simplify the creation of an instance with the property in question set to true.
+`UnParserSettings.WithGroupSwitchesOnly()` and `UnParserSettings.WithUseEqualTokenOnly()` are just factory methods to simplify the creation of an instance with the property in the name set to true.
 
 ## Further Notes
 
