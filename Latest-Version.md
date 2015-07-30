@@ -350,7 +350,7 @@ class Example {
   public Example(
     string helpText, // description of example
     IEnumerable<UnParserSettings> formatStyles, // different styles of generated command line
-    object sample, // instance with sample data
+    object sample // instance with sample data
   )
   // ...omissis...
 }
