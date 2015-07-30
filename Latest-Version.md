@@ -332,14 +332,15 @@ var arguments = CommandLine.Parser.Default.FormatCommandLine(options, config => 
 The `Usage` attribute is a new **2.0.x** feature that allows you to format application usage examples with easy. You've to mark a static property of your _instance_ or _verb instance_ class and supply metadata as in the snippet above.
 ```csharp
 class Options {
-// Normal options here.
+  // Normal options here.
 
-[Usage(ApplicationAlias = "yourapp")]
-public static IEnumerable<Example> Examples {
-  get {
-    yield return new Example("Normal scenario", new Options { InputFile = "file.bin", OutputFile = "out.bin" });
-    yield return new Example("Logging warnings", UnParserSettings.WithGroupSwitchesOnly() , new Options { InputFile = "file.bin", LogWarning = true });
-    yield return new Example("Logging errors", new[] { UnParserSettings.WithGroupSwitchesOnly(), UnParserSettings.WithUseEqualTokenOnly() }, new Options { InputFile = "file.bin", LogError = true });
+  [Usage(ApplicationAlias = "yourapp")]
+  public static IEnumerable<Example> Examples {
+    get {
+      yield return new Example("Normal scenario", new Options { InputFile = "file.bin", OutputFile = "out.bin" });
+      yield return new Example("Logging warnings", UnParserSettings.WithGroupSwitchesOnly() , new Options { InputFile = "file.bin", LogWarning = true });
+      yield return new Example("Logging errors", new[] { UnParserSettings.WithGroupSwitchesOnly(), UnParserSettings.WithUseEqualTokenOnly() }, new Options { InputFile = "file.bin", LogError = true });
+    }
   }
 }
 ```
