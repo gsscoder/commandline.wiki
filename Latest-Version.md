@@ -309,7 +309,6 @@ The feature will work with immutable instances and already supports **F#** `'T o
 
 If you need more control over output, you can use the following overload:
 ```csharp
-enum NameStyleFormat { PreferLongName, PerferShortName }
 class UnParserSettings {
   // Short or long name?
   bool PreferShortName { get; set; }
