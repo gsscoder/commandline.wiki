@@ -345,6 +345,20 @@ public static IEnumerable<Example> Examples {
 The real constraints are visibility, data type and the need to define the property static; anyway I'll suggest you to name the property `Examples` in all your applications.
 
 The `Example` class is used to supply metadata to `HelpText.AutoBuild()` that will add a properly formatted `USAGE:` section to your help screen.
+```csharp
+class Example {
+  public Example(
+    string helpText, // description of example
+    IEnumerable<UnParserSettings> formatStyles, // different styles of generated command line
+    object sample, // instance with sample data
+  )
+  // ...omissis...
+}
+```
+
+The important thing to know is that `UnParserSettings` is exactly the same type accepted by `Parser.FormatCommandLine<T>(T options, Action<UnParserSettings>)`; since this API is the same used internally to generate part of example command line arguments.
+
+`UnParserSettings.WithGroupSwitchesOnly()` and `UnParserSettings.WithUseEqualTokenOnly()` are just factory methods to simplify the creation of an instance with the property in question set to true.
 
 ## Further Notes
 
