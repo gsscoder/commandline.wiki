@@ -363,6 +363,33 @@ The important thing to know is that `UnParserSettings` is exactly the same type 
 
 `UnParserSettings.WithGroupSwitchesOnly()` and `UnParserSettings.WithUseEqualTokenOnly()` are just factory methods to simplify the creation of an instance with the property in the name set to true.
 
+The above output is taken from a unit test.
+```bash
+CommandLine 2.0.201-alpha
+Copyright (c) 2005 - 2015 Giacomo Stelluti Scala
+
+ERROR(S):
+  Option 'badoption' is unknown.
+
+USAGE:
+Cloning quietly:
+  git clone --quiet https://github.com/gsscoder/railwaysharp
+Cloning without hard links:
+  git clone --no-hardlinks https://github.com/gsscoder/csharpx
+
+
+  --no-hardlinks    Optimize the cloning process from a repository on a local 
+                    filesystem by copying files.
+
+  -q, --quiet       Suppress summary message.
+
+  --help            Display this help screen.
+
+  --version         Display version information.
+
+  URLS (pos. 0)     A list of url(s) to clone.
+```
+
 ## Further Notes
 
 This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue.
