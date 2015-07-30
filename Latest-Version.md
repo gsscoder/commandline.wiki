@@ -276,6 +276,8 @@ There's a great difference between **2.0** and previous stable(s), since the new
 
 If you want to manage the help screen by our own, just leave `ParserSettings.HelpWriter` not set and, when parsing fails, build and print your custom help screen. Also in such case, you're not forced to do everything from scratch: you can use the same types employed by the library that live in `CommandLine.Text` namespace.
 
+See also `Usage` attribute [paragraph](Latest-Version#usage-attribute).
+
 ## Unparsing
 
 You can transform back a parsed instance or a freshly created one into a string with command line arguments.
