@@ -250,7 +250,7 @@ This is the same feature that allow you to parse against an **F#** record:
 type options = {
   [<Option>] files : seq<string>;
   [<Option>] verbose : bool;
-  [<Option>] offset : option int64;
+  [<Option>] offset : int64 option;
 }
 ```
 
