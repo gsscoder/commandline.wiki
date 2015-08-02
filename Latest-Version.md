@@ -363,6 +363,11 @@ The important thing to know is that `UnParserSettings` is exactly the same type 
 
 `UnParserSettings.WithGroupSwitchesOnly()` and `UnParserSettings.WithUseEqualTokenOnly()` are just factory methods to simplify the creation of an instance with the property in the name set to true.
 
+If you're an experienced command line user, you're wondering how `AutoBuild()` will handle this data when you define `AssemblyUsage` attribute. It will follows the rules above:
+1. Prints header (`SentenceBuilder.UsageHadingText`) if you've used `Usage` or `AssemblyUsage` attribute and such header isn't an empty string (default `USAGE:`).
+2. Prints content provided by `AssemblyUsage` if defined.
+3. Prints content provided by `Usage` if defined.
+
 The above output is taken from a unit test.
 ```bash
 CommandLine 2.0.201-alpha
