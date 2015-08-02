@@ -395,6 +395,13 @@ Cloning without hard links:
   URLS (pos. 0)     A list of url(s) to clone.
 ```
 
+If you build `HelpText` instance by your own, you can rely on three methods to gather `Usage` attribute data:
+```csharp
+static string RenderUsageText<T>(ParserResult<T> parserResult)
+static string RenderUsageText<T>(ParserResult<T> parserResult, Func<Example, Example> mapperFunc)
+static IEnumerable<string> RenderUsageTextAsLines<T>(ParserResult<T> parserResult, Func<Example, Example> mapperFunc)
+```
+
 ## Further Notes
 
 This section is a reduced version of the full wiki, still dedicated to latest stable. Sometimes old information can be adapted to **2.0.x**, but if not feel free to ask by opening an issue.
