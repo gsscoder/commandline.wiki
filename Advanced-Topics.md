@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 ## Multi-Culture Support
 The parser is culture-aware. The ``args[]`` array passed to ``ParseArguments<T>(...)`` is a string array, so when the parser loads data into target instance every string undergoes a conversion.
 
