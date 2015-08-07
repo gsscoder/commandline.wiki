@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 # Mapping Properties to Options
 You can map almost any data type to command line option.
 
