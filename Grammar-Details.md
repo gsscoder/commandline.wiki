@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 If you're not familiar with *nix command line environment, you should know that this library was inspired by C function [getopt](http://www.gnu.org/software/libc/manual/html_node/Getopt.html).
 
 You may want read also this Wikipedia [article](http://en.wikipedia.org/wiki/Getopt).
