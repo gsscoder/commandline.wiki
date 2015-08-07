@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 From __Version 1.9.4.91__ you get the opportunity to define a syntax similar to git or other popular command line tools.
 
 ```
