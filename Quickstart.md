@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 The instructions contained here will help you to use Command Line Parser Library in short time and with little effort.
 
 If you're already an user of the library, please check changes to [Public API](https://github.com/gsscoder/commandline/blob/master/doc/PublicAPI.md).
