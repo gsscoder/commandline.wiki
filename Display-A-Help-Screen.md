@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 Mapping a method with **HelpOptionAttribute** will allow the parser to display a help screen when parsing rules are violated.
 
 ```csharp
