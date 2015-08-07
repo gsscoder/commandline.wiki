@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 The parser can be configured to ignore valid input and defer its processing to another part of the application you’re designing.
 This fits particularly well in a **plug-in scenario**.
 
