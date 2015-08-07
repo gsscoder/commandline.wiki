@@ -1,3 +1,5 @@
+> **IMPORTANT NOTE:** This wiki refers to **latest stables**, if a beta version is available in github master branch please refer to [[Latest Version]].
+
 ## Strict Parsing
 If your application cannot recover after a failed parsing, entrust strict parsing.
 
