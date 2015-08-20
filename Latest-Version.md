@@ -149,12 +149,12 @@ var result = Parser.Default.ParseArguments<Options>(args)
   .WithNotParsed(errors => ...) // errors is an sequence of type IEnumerable<Error>
 ```
 
-These methods accept a `System.Action` lambda, but if you prefer another approach, you can transform the parser result into any other value using `Return(...)`:
+These methods accept a `System.Action` lambda, but if you prefer another approach, you can transform the parser result into any other value using `MapResult(...)` (and its overloads):
 ```csharp
 // you can directly turn the result into an exit code for example
 int Main(string[] args) {
   return Parser.Default.ParseArguments<Options>(args)
-    .Return(
+    .MapResult(
       options => RunAndReturnExitCode(options),
       _ => 1);
 }
@@ -193,11 +193,11 @@ Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args)
   .WithNotParsed(errs => ...)
 ```
 
-Coherently with `ParseArguments<T1, T2, ...>()` overloads used for verbs, you can take advantage also of `Return<T1, T2, ...>()`. Like in the sample with a single target instance, here we turn the parsed verb into an exit code:
+Coherently with `ParseArguments<T1, T2, ...>()` overloads used for verbs, you can take advantage also of `MapResult<T1, T2, ...>()`. Like in the sample with a single target instance, here we turn the parsed verb into an exit code:
 ```csharp
 int Main(string[] args) {
   return Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args)
-    .Return(
+    .MapResult(
       (AddOptions opts) => RunAddAndReturnExitCode(opts),
       (CommitOptions opts) => RunCommitAndReturnExitCode(opts),
       (CloneOptions opts) => RunCloneAndReturnExitCode(opts),
