@@ -138,7 +138,7 @@ If **parsing succeeds**, you'll get a the derived `Parsed<T>` type that exposes 
 
 If **parsing fails**, you'll get a derived `NotParsed<T>` type with errors present in `Errors` sequence.
 
-Even though it's possible to examine the `Errors` sequence, it's recommended to quit with an appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to `Console.Error`.
+Even though it's possible to examine the `Errors` sequence, it's recommended to quit with an appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to `Console.Error`. If the parser is instantiated by using the constructor, the `ParserSettings.HelpWriter` needs to be set properly in order for the help text to be shown. Refer to Section [Help Screen](#help-screen) for more detail.
 
 This small hierarchy is modelled like an **F#** discriminated union. You don't need a type cast to discover which derived type you received, you can simply examine the `Tag` property.
 
