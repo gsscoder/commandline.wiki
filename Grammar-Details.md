@@ -31,7 +31,7 @@ Short options can be grouped, so that:
 ;; this is valid (omitting space between short options)
 $ coolapp -vf my.file
 
-;; and also this (omitting space between short option an its value)
+;; and also this (omitting space between short option and its value)
 $ coolapp -vfmy.file
 ```
 
@@ -80,7 +80,7 @@ Unbound values are values not bound to any specific options (the parser has its 
 $ fakecompiler source1.cs source2.cs source3.cs source4.cs --optimize-all
 ```
 
-For clarity I've put `optimize-all` at the end, but since for the sake of the sample we suppose its bound to a boolean, I could have put it anywhere:
+For clarity I've put `optimize-all` at the end, but for the sake of example we suppose it is bound to a boolean. I could have put it anywhere:
 
 ```
 $ fakecompiler source1.cs source2.cs --optimize-all source3.cs source4.cs
