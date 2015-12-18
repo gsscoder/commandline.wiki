@@ -64,7 +64,7 @@ class Options {
   public IEnumerable<string> StringSeq { get; set; }
 
   [Value(2)]
-  public DoubleValue { get; set; }
+  public double DoubleValue { get; set; }
 }
 ```
 
