@@ -4,7 +4,7 @@ From a git repository perspective, 2.0 alpha lives in the `master` branch, while
 
 Public branches may exist as part of development, but are normally of collaborator's interest only.
 
-I recommend that you refer to the [unit tests](https://github.com/gsscoder/commandline/blob/master/src/CommandLine.Tests/Unit/ParserTests.cs) of the ``Parser`` class to get started.
+I recommend that you refer to the [unit tests](https://github.com/gsscoder/commandline/blob/master/tests/CommandLine.Tests/Unit/ParserTests.cs) of the ``Parser`` class to get started.
 
 ## Get it
 I recommend cloning the repository since I will not push the alpha branch to NuGet very often. Each time I publish the alpha, I'll warn [Twitter followers](https://twitter.com/gsscoder).
