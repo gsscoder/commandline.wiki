@@ -146,7 +146,7 @@ Two convenient extension methods are provided to help you access values:
 ```csharp
 var result = Parser.Default.ParseArguments<Options>(args)
   .WithParsed(options => ...) // options is an instance of Options type
-  .WithNotParsed(errors => ...) // errors is an sequence of type IEnumerable<Error>
+  .WithNotParsed(errors => ...) // errors is a sequence of type IEnumerable<Error>
 ```
 
 These methods accept a `System.Action` lambda, but if you prefer another approach, you can transform the parser result into any other value using `MapResult(...)` (and its overloads):
@@ -184,7 +184,7 @@ In this case the `T Value` property of `ParserResult<T>` will be `object` but wi
 
 The only change with normal parsing is the requirement to query the `Parsed<object>.Value` property and invoke the application logic written to handle a specific verb.
 
-An helper extension method is provided to simplify this task:
+A helper extension method is provided to simplify this task:
 ```csharp
 Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args)
   .WithParsed<AddOptions>(opts => ...)
@@ -213,7 +213,7 @@ In this way application users can display specific verb command help screen.
 ```bash
 $ app help
 ```
-Or will display an help screen for available verbs.
+Or will display a help screen for available verbs.
 
 ## Immutable Target
 
@@ -258,7 +258,7 @@ As you can see the `options.offset` record member was defined as `option<int64>`
 
 ## Help Screen
 
-One of strengths of this library lies in the ability to automatically generate an help screen for the end user. This is formatted using common conventions of command line applications through the use of metadata defined in `Option`, `Value` and `Verb` attributes.
+One of strengths of this library lies in the ability to automatically generate a help screen for the end user. This is formatted using common conventions of command line applications through the use of metadata defined in `Option`, `Value` and `Verb` attributes.
 
 The library supplies a built-in `--help` switch that halts processing and displays the help screen. The help screen is also displayed when parsing process fails, along with clear and explicit description of every error encountered.
 
