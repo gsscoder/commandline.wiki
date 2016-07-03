@@ -101,7 +101,7 @@ class Options
     var help = new HelpText();
 
     // ...
-    if (this.LastParserState.Errors.Any())
+    if (this.LastParserState?.Errors.Any() == true)
     {
       var errors = help.RenderParsingErrorsText(this, 2); // indent with two spaces
 
