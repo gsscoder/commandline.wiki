@@ -11,7 +11,8 @@ Create a Console Application with Visual Studio and write this command at Packag
 PM> Install-Package CommandLineParser
 ```
 
-Please take note that if a _beta_ is not stable enough not be published on NuGet.
+Note: if a _beta_ release is not stable enough, it will not be published on NuGet.
+
 If you prefer source inclusion, follow these steps to link a [git submodule](http://git-scm.com/book/en/Git-Tools-Submodules):
 
 ```
