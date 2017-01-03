@@ -1,4 +1,4 @@
-As you can see, Version 2.0 is publicly available as an __alpha__. This is not just a matter of _stability_, it also means that the **API** is subject to change until it is promoted beyond pre-release status.
+Version 2.0 is an __alpha__ version. Besides not being battle tested, the **API** might undergo breaking changes without a bump in the major version.
 
 From a git repository perspective, 2.0 alpha lives in the `master` branch, while the latest stable branch can be found in [stable-1.9.71.2](https://github.com/gsscoder/commandline/tree/stable-1.9.71.2); previous versions are tagged.
 
@@ -20,7 +20,7 @@ PM> Install-Package CommandLineParser -Version 2.0.9-alpha
 ```
 
 ## Overview
-The package doesn't have any dependencies. The reference to `FSharp.Core.dll` is only required at _compile time_ or at _runtime_ for **F#** projects (which contain this reference by default).
+The package has no dependencies. The reference to `FSharp.Core.dll` is only required at _compile time_ or at _runtime_ for **F#** projects (which contain this reference by default).
 
 The Parser is activated from the `Parser` class, defined in the `CommandLine` namespace. I suggest that you use the pre-configured `Default` singleton, and only construct your own instance when really required.
 
@@ -37,11 +37,11 @@ var result = parser.ParseArguments<Options>(args)
 
 In the latter case the `Parser(Action<ParserSettings>)` constructor was called to configure the parser via the `ParserSettings` instance.
 
-The `CommandLine.Text` namespace contains everything you need to create a user friendly help screen. This is done in a completely automated manner if `ParserSettings.HelpWriter` is set.
+The `CommandLine.Text` namespace contains everything you need to create a user friendly help screen. This is done in a automatically if `ParserSettings.HelpWriter` is set.
 
 The default instance `Parser.Default` initializes with `ParserSettings.HelpWriter` set to `Console.Error`.
 
-These features are completely optional, so you can take advantage of and customize features to any degree you like.
+These features are optional.
  
 ## Options
 Version 2.0 uses only two attributes to describe option syntax: `Option` and `Value`·
@@ -91,7 +91,7 @@ class Options {
 
 ### [Option] Attribute
 
-Omitting an option name is perfectly acceptable. In such a case, the long name will be inferred from the member's name.
+If you Omit the option name the long name will be inferred from the member's name.
 ```csharp
 class Options {
   [Option]
@@ -125,14 +125,14 @@ You could overlay `Min=1` with `Required=true` but there's no point in doing so 
 
 ## Parsing
 
-Parsing is as easy as writing one line of code:
+Parsing is a single liner:
 ```csharp
 var result = Parser.Default.ParseArguments<Options>(args);
 ```
 
-The above is a basic usage scenario (without verbs) utilizing the default pre-built instance to parse input arguments and using the rules specified in `Options` (as described above).
+The above is a basic usage scenario (without verbs) utilizing the default pre-built instance to parse input arguments using the rules specified in the `Options` class.
 
-The `result` variable (defined here using implicit typing) is of type `ParserResult<T>`, or more specifically `ParserResult<Options>`.
+The `result` variable (defined here using implicit typing) is of type `ParserResult<T>`, where T is the options class you defined (e.g `ParserResult<Options>`).
 
 If **parsing succeeds**, you'll get a the derived `Parsed<T>` type that exposes an instance of `T` through its `Value` property.
 
@@ -140,7 +140,7 @@ If **parsing fails**, you'll get a derived `NotParsed<T>` type with errors prese
 
 Even though it's possible to examine the `Errors` sequence, it's recommended to quit with an appropriate error code. The library **help subsystem** will print out usage and error descriptions automatically. The parser default instance is configured to output this text to `Console.Error`. If the parser is instantiated by using the constructor, the `ParserSettings.HelpWriter` needs to be set properly in order for the help text to be shown. Refer to Section [Help Screen](#help-screen) for more detail.
 
-This small hierarchy is modelled like an **F#** discriminated union. You don't need a type cast to discover which derived type you received, you can simply examine the `Tag` property.
+This hierarchy is modeled like an **F#** discriminated union. You can check the property `Tag` to see which derived type you received, no need for casting.
 
 Two convenient extension methods are provided to help you access values:
 ```csharp
@@ -162,7 +162,7 @@ int Main(string[] args) {
 
 ## Verbs
 
-To take advantage of verb commands simply an option class for each verb decorated with `[Verb]` attribute:
+To use verb commands create an option class for each verb decorated with the `[Verb]` attribute:
 ```csharp
 [Verb("add", HelpText = "Add file contents to the index.")]
 class AddOptions { //normal options here
@@ -243,7 +243,7 @@ class Options {
 }
 ```
 
-The parser will rank this class as immutable by the absence of public property setters and fields.
+The parser will detect this class as immutable by the absence of public property setters and fields.
 
 This is the same feature that allow you to parse against an **F#** record:
 ```fsharp
@@ -268,7 +268,6 @@ The parser can also print version information (taken from assembly level attribu
 
 If you use the pre-built singleton, this is configured to print the help screen to `Console.Error`. You can change this setting, creating and configuring a `Parser` instance by your own:
 ```csharp
-// As you can see, it's a really simple:
 var parser = new Parser(config => config.HelpWriter = Console.Out);
 ```
 
