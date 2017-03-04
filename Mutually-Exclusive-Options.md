@@ -24,10 +24,10 @@ class Options
 and group options in different set. In this way if you combine an __ftp__ option with a __web__ one, parsing will fail.
 
 ```
-;; permitted
+;; denied
 $ app --enablejavascript --documentroot ~/var/local/website
 
-;; denied
+;; permitted
 $ app --anonymouslogin --enablejavascript
 ```
 
