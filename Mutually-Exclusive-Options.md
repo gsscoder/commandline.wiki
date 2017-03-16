@@ -23,6 +23,13 @@ class Options
 
 and group options in different set. In this way if you combine an __ftp__ option with a __web__ one, parsing will fail.
 
+Plese remember to activate the feature as shown in the following snippet.
+
+```
+var options = new OptionsWithDefaultSet();
+var parser = new CommandLine.Parser(new ParserSettings {MutuallyExclusive = true});
+```
+
 ```
 ;; denied
 $ app --enablejavascript --documentroot ~/var/local/website
