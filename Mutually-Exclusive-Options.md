@@ -30,6 +30,8 @@ var options = new OptionsWithDefaultSet();
 var parser = new CommandLine.Parser(new ParserSettings {MutuallyExclusive = true});
 ```
 
+Follows behaviour in the terminal.
+
 ```
 ;; denied
 $ app --enablejavascript --documentroot ~/var/local/website
