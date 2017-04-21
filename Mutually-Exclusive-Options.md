@@ -21,7 +21,7 @@ class Options
 }
 ```
 
-and group options in different set. In this way if you combine an __ftp__ option with a __web__ one, parsing will fail. Options in the SAME set set can be combined together, but options cannot be combined across sets. For example, options in the __ftp__ can be combined, but when options from the __web__ and __ftp__ sets are together, an incompatible options error is produced.
+and group options in different set. In this way if you combine an __ftp__ option with a __web__ one, parsing will fail. Options in the SAME set set can be combined together, but options cannot be combined across sets. For example, options in the __ftp__ can be combined, but when options from the __web__ and __ftp__ sets are used together, an incompatible options error is produced.
 
 Please remember to activate the feature as shown in the following snippet.
 
