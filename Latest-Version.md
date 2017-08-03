@@ -328,8 +328,10 @@ var arguments = CommandLine.Parser.Default.FormatCommandLine(options, config => 
 
 ## [Usage] Attribute
 
-The `Usage` attribute is a new **2.0.x** feature that allows you to format application usage examples with ease. You've to mark a static property of your _instance_ or _verb instance_ class and supply metadata as in the snippet above.
+The `Usage` attribute is a new **2.0.x** feature that allows you to format application usage examples with ease. You've to mark a static property of your _instance_ or _verb instance_ class and supply metadata as in the snippet above. Note that it lives in the `CommandLine.Text` namespace, unlike the Option attribute.
 ```csharp
+using CommandLine.Text;
+
 class Options {
   // Normal options here.
 
