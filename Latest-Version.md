@@ -37,7 +37,7 @@ var result = parser.ParseArguments<Options>(args);
 
 In the latter case the `Parser(Action<ParserSettings>)` constructor was called to configure the parser via the `ParserSettings` instance.
 
-The `CommandLine.Text` namespace contains everything you need to create a user friendly help screen. This is done in a automatically if `ParserSettings.HelpWriter` is set.
+The `CommandLine.Text` namespace contains everything you need to create a user friendly help screen. This is done automatically if `ParserSettings.HelpWriter` is set.
 
 The default instance `Parser.Default` initializes with `ParserSettings.HelpWriter` set to `Console.Error`.
 
@@ -50,7 +50,7 @@ Version 2.0 uses only two attributes to describe option syntax: `Option` and `Va
 
 When applied to sequences you can also define `Min` and `Max` properties to specify a range of values.
 
-`Value` resembles `ValueOption` and `ValueList` from previous versions. Akin the new `Option` attribute, they can be applied to sequences, and now support the `Required` property too.
+`Value` resembles `ValueOption` and `ValueList` from previous versions. Akin to the new `Option` attribute, it can be applied to sequences, and now support the `Required` property too.
 
 ### [Value] Attribute
 
@@ -175,7 +175,7 @@ class CloneOptions { //normal options here
 }
 ```
 
-A this point you have to use a proper `ParserArguments<T1, T2...>` overload that accepts more than one type (without using the overload with variadic arguments, the library define versions with up to 16 type parameters):
+A this point you have to use a proper `ParserArguments<T1, T2...>` overload that accepts more than one type (without using the overload with variadic arguments, the library defines versions with up to 16 type parameters):
 ```csharp
 var result = Parser.Default.ParseArguments<AddOptions, CommitOptions, CloneOptions>(args);
 ```
