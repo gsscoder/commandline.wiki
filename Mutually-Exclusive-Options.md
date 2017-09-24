@@ -5,7 +5,7 @@ You can define options as belonging to a set that is mutually exclusive. Conside
 Defining the options class as follows:
 
 ```csharp
-class Options
+class OptionsWithDefaultSet
 {
   [Option(MutuallyExclusiveSet = "web")]
   public string DocumentRoot { get; set; }
@@ -25,9 +25,12 @@ and group options in different set. In this way if you combine an __ftp__ option
 
 Please remember to activate the feature as shown in the following snippet.
 
-```
+```csharp
 var options = new OptionsWithDefaultSet();
-var parser = new CommandLine.Parser(new ParserSettings {MutuallyExclusive = true});
+bool isOk = new Parser(s =>
+            {
+                s.MutuallyExclusive = true;
+            }).ParseArguments(args, options);
 ```
 
 Follows behaviour in the terminal.
