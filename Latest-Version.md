@@ -134,7 +134,7 @@ The above is a basic usage scenario (without verbs) utilizing the default pre-bu
 
 The `result` variable (defined here using implicit typing) is of type `ParserResult<T>`, where T is the options class you defined (e.g `ParserResult<Options>`).
 
-If **parsing succeeds**, you'll get a the derived `Parsed<T>` type that exposes an instance of `T` through its `Value` property.
+If **parsing succeeds**, you'll get a derived `Parsed<T>` type that exposes an instance of `T` through its `Value` property.
 
 If **parsing fails**, you'll get a derived `NotParsed<T>` type with errors present in `Errors` sequence.
 
