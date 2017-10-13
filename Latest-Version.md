@@ -283,7 +283,7 @@ You can transform back a parsed instance or a freshly created one into a string 
 Assuming this options class:
 ```csharp
 class Options {
-  [Option('i','input')] public string InputFile { get; set; }
+  [Option('i',"input")] public string InputFile { get; set; }
   [Option('w')] public IEnumerable<string> Words { get; set; }
 }
 ```
