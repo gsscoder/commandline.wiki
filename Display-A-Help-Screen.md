@@ -16,7 +16,7 @@ class Options
 }
 ```
 
-In this sample, the ``-p|--person-to-great`` option is mandatory. Omitting it will cause the parser to display the string returned by ``Options::GetUsage()``.
+In this sample, the ``-p|--person-to-greet`` option is mandatory. Omitting it will cause the parser to display the string returned by ``Options::GetUsage()``.
 
 When mapping a method with ``HelpOption`` there are only a few constraints to respect. The method must be an instance method, it has to return a string and accept no parameters. The name of the method is your choice.
 
