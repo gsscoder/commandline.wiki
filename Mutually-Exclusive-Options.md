@@ -36,10 +36,10 @@ bool isOk = new Parser(s =>
 Follows behaviour in the terminal.
 
 ```
-;; denied
+;; permitted
 $ app --enablejavascript --documentroot ~/var/local/website
 
-;; permitted
+;; denied
 $ app --anonymouslogin --enablejavascript
 ```
 
